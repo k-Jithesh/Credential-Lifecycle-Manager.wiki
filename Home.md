@@ -60,7 +60,7 @@ This is a living document and reflects the latest packages on `main`. Any behavi
 ## Advanced references
 
 - [Solution architecture](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/SOLUTION_ARCHITECTURE.md)
-- [Installation reference](../Install-CLM)
+- [Installation reference](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/INSTALL.md)
 - [Custom connector reference](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/CUSTOM_CONNECTORS.md)
 - [RBAC and coverage](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/RBAC_AND_COVERAGE.md)
 - [Owner resolution internals](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/OWNER_RESOLUTION.md)

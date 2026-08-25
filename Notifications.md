@@ -96,5 +96,5 @@ The daily queue creates auditable, deduplicated records only at the group's sele
 ## Technical reference
 
 - [Owner resolution and delivery behavior](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/OWNER_RESOLUTION.md)
-- [Installation reference](../Install-CLM)
+- [Installation reference](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/INSTALL.md)
 - [Identity and access](Identity-and-Access)

@@ -116,6 +116,6 @@ All required solutions are present, connector tests succeed, the discovery flow 
 
 ## Technical reference
 
-- [Detailed installation reference](../Install-CLM)
+- [Detailed installation reference](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/INSTALL.md)
 - [Custom connector setup](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/CUSTOM_CONNECTORS.md)
 - [Solution architecture](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/SOLUTION_ARCHITECTURE.md)

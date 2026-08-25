@@ -129,7 +129,7 @@ The visible symptom is either corrected or tied to a documented current limitati
 
 ## Technical reference
 
-- [Installation reference](../Install-CLM)
+- [Installation reference](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/INSTALL.md)
 - [Custom connectors](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/CUSTOM_CONNECTORS.md)
 - [RBAC and coverage](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/RBAC_AND_COVERAGE.md)
 - [Owner resolution](https://github.com/k-Jithesh/Credential-Lifecycle-Manager/blob/main/docs/OWNER_RESOLUTION.md)
